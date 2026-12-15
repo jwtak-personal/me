@@ -4,7 +4,7 @@ export const AREAS = [
   { id: 'money', name: '돈' },
   { id: 'car', name: '차', metric: { key: 'odometer', name: '주행거리', unit: 'km' } },
   { id: 'home', name: '생활' },
-  { id: 'health', name: '건강', metric: { key: 'weight', name: '체중', unit: 'kg' } },
+  { id: 'health', name: '건강', metric: { key: 'weight', name: '체중', unit: 'kg' }, goals: true },
   { id: 'skin', name: '관리' },
   { id: 'rest', name: '쉼' },
   { id: 'growth', name: '성장', goals: true },

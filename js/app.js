@@ -1,6 +1,6 @@
-import { AREAS } from './templates.js?v=20261124a';
-import * as L from './logic.js?v=20261124a';
-import { store } from './store.js?v=20261124a';
+import { AREAS } from './templates.js?v=20261215a';
+import * as L from './logic.js?v=20261215a';
+import { store } from './store.js?v=20261215a';
 
 const app = document.getElementById('app');
 const dlg = document.getElementById('sheet');
